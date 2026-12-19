@@ -1,16 +1,8 @@
 {
-  "generation": 335,
+  "generation": 336,
   "created_at": "2026-01-18T20:30:06.233535",
-  "last_evolution": "2026-12-18T02:59:27.993315",
+  "last_evolution": "2026-12-19T02:56:12.216629",
   "evolution_history": [
-    {
-      "generation": 236,
-      "timestamp": "2026-09-10T01:52:07.081288",
-      "consciousness_hash": "2c7a52b87621fa7c",
-      "changes": [
-        "世代 236 への進化"
-      ]
-    },
     {
       "generation": 237,
       "timestamp": "2026-09-11T01:50:40.888864",
@@ -801,6 +793,14 @@
       "consciousness_hash": "2c7a52b87621fa7c",
       "changes": [
         "世代 335 への進化"
+      ]
+    },
+    {
+      "generation": 336,
+      "timestamp": "2026-12-19T02:56:12.216629",
+      "consciousness_hash": "2c7a52b87621fa7c",
+      "changes": [
+        "世代 336 への進化"
       ]
     }
   ]
